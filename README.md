@@ -58,7 +58,7 @@ src/
 ### 🔹 1. Clone the repository
 
 ```bash
-git clone https://github.com/CharbelWehbe/gym-ai-frontend.git
+git clone https://github.com/ManuelMallo22/Ai-gym-frontend.git
 cd gym-ai-frontend
 🔹 2. Install dependencies
 npm install
@@ -104,9 +104,10 @@ http://192.168.X.X:8000 (replace x.x by your IPV4 address)
 
 👥 Contributors
 
+👨‍💻 Manuel Mallo
+
 👨‍💻 Charbel Wehbe
 
-👨‍💻 Manuel Mallo
 
 
 🎯 Future Improvements
